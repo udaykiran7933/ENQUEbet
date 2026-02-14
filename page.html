@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENQUEbet Dashboard</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body{
+  background:#0b0f1a;
+  color:white;
+  height:100vh;
+}
+
+/* MAIN LAYOUT */
+.dashboard{
+  display:grid;
+  grid-template-columns:230px 1fr 300px;
+  height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+  background:#0f1423;
+  padding:20px;
+  border-right:1px solid #1f2937;
+}
+
+.logo{
+  color:#8b5cf6;
+  font-weight:700;
+  font-size:22px;
+  margin-bottom:25px;
+}
+
+.menu div{
+  padding:12px;
+  margin:5px 0;
+  border-radius:8px;
+  color:#9ca3af;
+  cursor:pointer;
+}
+.menu div:hover{
+  background:#1f2937;
+  color:white;
+}
+
+/* FEED */
+.feed{
+  padding:25px;
+}
+
+/* top pills */
+.tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+.tab{
+  padding:8px 18px;
+  border-radius:20px;
+  background:#111827;
+}
+.active{
+  background:linear-gradient(90deg,#7c6cff,#3b82f6);
+}
+
+/* post box */
+.postBox{
+  background:#111827;
+  padding:18px;
+  border-radius:14px;
+  margin-bottom:20px;
+}
+
+.postBox input{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:8px;
+  background:#0b0f1a;
+  color:white;
+  margin-bottom:10px;
+}
+
+.buttons{
+  display:flex;
+  gap:10px;
+}
+.buttons button{
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+}
+
+/* Post Card */
+.post{
+  background:#111827;
+  padding:18px;
+  border-radius:14px;
+  margin-top:15px;
+}
+
+.postHeader{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:10px;
+}
+
+.follow{
+  background:#7c6cff;
+  padding:6px 12px;
+  border-radius:6px;
+}
+
+.actions{
+  margin-top:10px;
+  color:#9ca3af;
+}
+
+/* RIGHT PANEL */
+.right{
+  background:#0f1423;
+  padding:20px;
+  border-left:1px solid #1f2937;
+}
+
+.profile{
+  text-align:center;
+  background:#111827;
+  padding:18px;
+  border-radius:12px;
+}
+
+.profile img{
+  width:70px;
+  border-radius:50%;
+}
+
+.profile button{
+  margin-top:10px;
+  padding:8px 14px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+}
+
+.news{
+  margin-top:20px;
+  background:#111827;
+  padding:18px;
+  border-radius:12px;
+  font-size:14px;
+  color:#cbd5e1;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .dashboard{
+    grid-template-columns:70px 1fr;
+  }
+  .right{
+    display:none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">ENQUEbet</div>
+    <div class="menu">
+      <div>Home</div>
+      <div>Search</div>
+      <div>Post</div>
+      <div>Message</div>
+      <div>Notification</div>
+      <div>Profile</div>
+      <div>Courses</div>
+      <div>Resources</div>
+      <div>Updates</div>
+      <div>Shop</div>
+      <div>Research</div>
+    </div>
+  </div>
+
+  <!-- Feed -->
+  <div class="feed">
+    <div class="tabs">
+      <div class="tab active">Public</div>
+      <div class="tab">College</div>
+      <div class="tab">Open Idea</div>
+    </div>
+
+    <div class="postBox">
+      <input placeholder="Describe your idea..." />
+      <div class="buttons">
+        <button>Upload</button>
+        <button>Attach</button>
+        <button>Publish</button>
+      </div>
+    </div>
+
+    <div class="post">
+      <div class="postHeader">
+        <div>dinesh_kumar</div>
+        <div class="follow">+ Follow</div>
+      </div>
+      <p>Enter your title… example title</p>
+      <div class="actions">Like • Comment • Share</div>
+    </div>
+  </div>
+
+  <!-- Right Panel -->
+  <div class="right">
+    <div class="profile">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBxe6n10B2UpirbmZ75MacXwjcihlHBzdDA&s">
+      <h3>jai</h3>
+      <button>Follow</button>
+    </div>
+
+    <div class="news">
+      <h3>ENQUEbet News</h3>
+      <p>New UI improvements released. Performance enhancements added.</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
